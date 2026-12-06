@@ -49,7 +49,6 @@ onAuthStateChanged(auth, (user) => {
   }
 });
 
-// Initialize Cloud Functions
 const functions = getFunctions(app);
 if (
   window.location.hostname === "localhost" ||
